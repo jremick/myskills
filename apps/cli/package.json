@@ -45,7 +45,7 @@
     "@myskills-app/core": "0.1.0-beta.21",
     "@myskills-app/skill-package": "0.1.0-beta.21",
     "esbuild": "^0.28.2",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "yaml": "2.9.1"
   },
   "dependencies": {
